@@ -2,7 +2,7 @@
   "name": "@5dive/mcp",
   "version": "0.3.0",
   "mcpName": "io.github.5dive-ai/5dive-mcp",
-  "description": "Model Context Protocol server for 5dive, over stdio or Streamable HTTP. Run your self-hosted 5dive agent team (tasks, agents, decisions, hiring, wiki) from Claude, ChatGPT, OpenAI dots or any MCP client.",
+  "description": "Model Context Protocol server for 5dive, over stdio or Streamable HTTP. Run your self-hosted 5dive agent team (tasks, agents, decisions, hiring, wiki) from ChatGPT, Claude, Grok Bot, Meta Muse or any MCP client.",
   "type": "module",
   "bin": {
     "5dive-mcp": "src/index.js"

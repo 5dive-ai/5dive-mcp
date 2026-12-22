@@ -1,5 +1,7 @@
 # 5dive MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-5dive-ai-5dive-mcp-869a4a9c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-5dive-ai-5dive-mcp-869a4a9c)
+
 [![npm](https://img.shields.io/npm/v/@5dive/mcp)](https://www.npmjs.com/package/@5dive/mcp)
 [![Awesome MCP Servers](https://img.shields.io/badge/Awesome-MCP%20Servers-8A2BE2)](https://github.com/punkpeye/awesome-mcp-servers)
 
